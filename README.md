@@ -1,4 +1,4 @@
-# HER EYES 👀
+# HER EYES 
 
 A colorful ASCII video visualizer built with Python.
 
